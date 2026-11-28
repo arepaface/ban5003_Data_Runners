@@ -1,0 +1,2 @@
+Model,Training_Observations,Validation_Observations,Training_Accuracy,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1
+Decision Tree,309097,77275,0.7589171036923684,0.7253445486897444,0.46443862751135845,0.3513530552734932,0.38072470215249915,0.6931568699964754
