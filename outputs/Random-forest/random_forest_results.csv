@@ -1,0 +1,2 @@
+Model,Training_Observations,Validation_Observations,Training_Accuracy,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1
+Random Forest,309097,77275,0.7617835177953847,0.725215140731155,0.47473829864885914,0.38812629755575534,0.4079155551210291,0.7048457751729614
