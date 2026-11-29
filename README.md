@@ -4,21 +4,56 @@ Section 1: Title + Summary
 Objective:  Machine learning model will help predict and prioritize 911 emergency calls using the call's priority on a scale of 1-9 as the anchor. The call center assigns a priority when each call is received, using information available at intake. The analysis will help the 911 Communications VP determine whether predictive modeling could serve as a decision support tool to flag incoming calls that may warrant different priority for call taker reviews. 
 Please note- this project is in reference to the Data4Good project competition, OLIST dataset was not used, some criteria did not apply to the project. Project submission was tailored to the milestone checklists as closely as possible.   
 
-Repository Structure
-data/ : raw datasets
-notebooks/ : project notebooks and analysis
-outputs/ : model results and visualizations
+Repository Structure:
+data/ – source datasets (train.csv, test.csv)
+notebooks/ – Logistic Regression and Decision Tree model notebooks
+outputs/ – model results, reports, and visualizations
+sql/ – SQL scripts and SQL-based data extraction examples
+notes/ – project notes and supporting documentation
+setup/ – project Python environment configuration
+requirements.txt – Python package dependencies
+README.md – project documentation
+
 Reproducibility
 This project uses:
 
 np.random.seed(42)
+python 3.14.2
 
 
 Section 2: Install - Exact Commands to create a venv and install dependencies
-
+Installation
+ 
+Clone the Repository
+git clone GitHub - joseph-smite/ban5003_Data_Runners
+cd ban5003_Data_Runners
+ 
+Create a Virtual Environment
+Codespaces:
+python3.14 -m venv .venv
+source .venv/bin/activate
+Windows PowerShell:
+py -3.14 -m venv .venv
+.venv\Scripts\Activate.ps1
+ 
+Upgrade pip
+python -m pip install --upgrade pip
+ 
+Install Dependencies
+pip install -r requirements.txt
+ 
+Verify Installation
+python --version
+Expected output:
+Python 3.14.2
+ 
+Launch Jupyter
+jupyter lab
+or
+jupyter notebook
 
 Section 3: Data Load (sample) delete if needed
-Our team will be using the train.csv dataset provided by the Data4Good Competition to develop the predictive classification models discussed in section 4. Since the dateset is already provided in CSV format, our team will not be using SQL to extract the data. Instead, the dataset will be imported directly into python using pandas library. However, our team has included a SQL extraction script under the SQL/directory to demonstrate how the data could be extracted if the training dataset were stored in relational database. To reproduce the analysis ensure that the train.csv file is located in data/directory before executing the notebooks outlined in Section 4. Running the SQL script is not required to reproduce our model results. 
+The train.csv dataset provided by the Data4Good Competition will be used to develop the predictive classification models discussed in Section 4. A SQL data pull was used to clean and organize the data before fitting into the training models. The train.csv dataset is located in the data folder and is pulled into the python model using SQLite. 
 
 Section 4: Run the analysis 
 
