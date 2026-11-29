@@ -1,0 +1,2 @@
+Model,Training_Observations,Validation_Observations,Training_Accuracy,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1
+Logistic Regression,309097,77275,0.713630349049004,0.7106826269815594,0.37210133564946285,0.27311024202877027,0.2931205154652634,0.6561591796752526
