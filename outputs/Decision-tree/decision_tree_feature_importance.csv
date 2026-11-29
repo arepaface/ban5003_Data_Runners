@@ -1,0 +1,58 @@
+Feature,Importance
+CallReceivedType_Non-Emergency Line,0.18374454653070144
+OccurrenceHour,0.13582021114298237
+CallReceivedType_911 System,0.09259675847525214
+InitialCaseTypeGroup_Other,0.08534391083292785
+InitialCaseTypeGroup_Vehicle,0.06323492350953144
+InitialCaseTypeGroup_Health and Welfare,0.06287992662716127
+InitialCaseTypeGroup_Undefined,0.032343375416330915
+InitialCaseTypeGroup_Administrative,0.029908137600211458
+InitialCaseTypeGroup_Traffic,0.028730826616594093
+InitialCaseTypeGroup_Code Violation,0.022027055421219542
+InitialCaseTypeGroup_Property,0.018534468578738784
+Zone_12    ,0.015582148226328616
+InitialCaseTypeGroup_Threat,0.014747931597979259
+CallReceivedType_Officer Initiated (Self-Initiated),0.014417972950908525
+Zone_DT    ,0.01344490778422719
+InitialCaseTypeGroup_Drugs/Alcohol,0.01203911716855808
+OccurrenceWeekday_Saturday,0.010359496388468723
+InitialCaseTypeGroup_Fraud,0.01023303924239041
+OccurrenceWeekday_Sunday,0.00854841628807539
+Zone_11    ,0.008005578789478416
+OccurrenceWeekday_Friday,0.007475574737581502
+Zone_13    ,0.006377825054658113
+OccurrenceWeekday_Thursday,0.006124282548525805
+InitialCaseTypeGroup_Assault/Homicide/Sex Related,0.006036899503422372
+OccurrenceWeekday_Tuesday,0.0060001409805307436
+OccurrenceWeekday_Monday,0.005921596748471225
+OccurrenceWeekday_Wednesday,0.005602486188088369
+Zone_14    ,0.005430033965255406
+Zone_20    ,0.0053187538020124546
+OccurrenceMonth_10,0.005167096845349776
+OccurrenceMonth_9,0.00510189177823236
+OccurrenceMonth_7,0.0050867981524110205
+OccurrenceMonth_6,0.00479146307008177
+Zone_15    ,0.004703331475338767
+OccurrenceMonth_8,0.004658765536072122
+Zone_21    ,0.004643040768709545
+OccurrenceMonth_5,0.0044576716406617735
+OccurrenceMonth_12,0.004363336070523802
+OccurrenceMonth_11,0.004335738187174336
+Zone_24    ,0.004229262391248443
+OccurrenceMonth_3,0.004102029260211722
+OccurrenceMonth_2,0.004067920275247791
+OccurrenceMonth_4,0.003789721037006558
+OccurrenceMonth_1,0.0037678063104220395
+Zone_19    ,0.003725540592649506
+InitialCaseTypeGroup_Domestic,0.0033295640491679177
+Zone_23    ,0.003315001384542454
+Zone_22    ,0.0030274115707697503
+Zone_GUAD  ,0.0015085459064303115
+InitialCaseTypeGroup_Juvenile,0.00044995365266199667
+Zone_CW    ,0.00016744064762905106
+InitialCaseTypeGroup_Fire,0.0001619267817873357
+CallReceivedType_Ringdown Line,0.00015837868077344945
+CallReceivedType_Internet/Email,6.0021218284505265e-05
+CallReceivedType_Text to 911,0.0
+Zone_9     ,0.0
+Zone_A2    ,0.0
