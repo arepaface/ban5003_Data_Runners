@@ -1,7 +1,8 @@
 Section 1: Title + Summary 
-911 Call Prioritization Project
-Objective
-Predict and prioritize 911 emergency calls using machine learning models.
+
+911 Call Prioritization Data4Good Project Competition
+Objective:  Machine learning model will help predict and prioritize 911 emergency calls using the call's priority on a scale of 1-9 as the anchor. The call center assigns a priority when each call is received, using information available at intake. The analysis will help the 911 Communications VP determine whether predictive modeling could serve as a decision support tool to flag incoming calls that may warrant different priority for call taker reviews. 
+Please note- this project is in reference to the Data4Good project competition, OLIST dataset was not used, some criteria did not apply to the project. Project submission was tailored to the milestone checklists as closely as possible.   
 
 Repository Structure
 data/ : raw datasets
